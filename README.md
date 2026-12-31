@@ -13,7 +13,7 @@ security, AI agents, developer tools.
 
 <samp>
 
-[x](https://x.com/ThatbV) · [linkdrift](https://linkdrift.app) · [crates.io](https://crates.io/crates/sentinel-guard) · [npm](https://www.npmjs.com/package/prism-triage)
+[x](https://x.com/onespookyboi) · [linkdrift](https://linkdrift.app) · [crates.io](https://crates.io/crates/sentinel-guard) · [npm](https://www.npmjs.com/package/prism-triage)
 
 </samp>
 
